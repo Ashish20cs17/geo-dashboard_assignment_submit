@@ -9,6 +9,10 @@ Build a React-based dashboard to visualize and interact with geospatial and tabu
 - React Leaflet
 - json-server (mock API)
 
+## 📸 Dashboard Preview
+
+![Geo Data Dashboard](./screenshots/Dashboard.png)
+
 ## Folder Structure
 - api: API calls
 - hooks: data fetching logic
