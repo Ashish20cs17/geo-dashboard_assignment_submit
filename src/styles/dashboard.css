@@ -1,0 +1,9 @@
+.dashboard {
+  padding: 16px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
